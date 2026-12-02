@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "meme_sleep_sound",
+	"version": "${version}",
+	"name": "Meme Sleep Sound",
+	"description": "Plays a meme sound when a player goes to sleep in a bed at night.",
+	"authors": [
+		"Glaiden_"
+	],
+	"license": "All-Rights-Reserved",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.mcreator.memesleepsound.MemeSleepSoundMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

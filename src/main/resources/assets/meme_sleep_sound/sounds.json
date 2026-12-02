@@ -1,0 +1,14 @@
+{
+  "meme_sleepsound": {
+    "sounds": [
+      {
+        "name": "meme_sleep_sound:sleeep2",
+        "stream": false
+      },
+      {
+        "name": "meme_sleep_sound:sleeep1",
+        "stream": false
+      }
+    ]
+  }
+}
